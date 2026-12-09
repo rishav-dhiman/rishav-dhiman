@@ -1,3 +1,5 @@
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+
 ### `~ $ whoami`
 
 ```text
@@ -129,3 +131,5 @@ status     Open to Full-Stack / Frontend Engineering roles (India · Remote)
 - **GitHub:** [github.com/rishav-dhiman](https://github.com/rishav-dhiman)
 
 <sub>Plain Terminal · every line is real data</sub>
+
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
