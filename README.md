@@ -44,11 +44,6 @@ currently exploring agentic AI & codebase-intelligence tools in public
   <td align="left">MERN personal finance &amp; budget tracker with Zod inline validation, year filtering, and month-over-month analytics · <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Tailwind CSS</code> <code>JWT</code> <code>Zod</code></td>
   <td align="left"><a href="https://vercel.app">budget-expense-tracker-project.vercel.app</a></td>
 </tr>
-<tr>
-  <td align="left"><a href="https://github.com/rishav-dhiman/obys-agency-clone"><b>obys-agency-clone</b></a></td>
-  <td align="left">Interactive creative agency showcase featuring smooth scroll animations, custom transitions, and editorial typography · <code>HTML</code> <code>CSS</code> <code>JavaScript</code></td>
-  <td align="left"><a href="https://github.io">rishav-dhiman.github.io/obys-agency-clone</a></td>
-</tr>
 </tbody>
 </table>
 
@@ -63,33 +58,69 @@ databases   PostgreSQL (Neon) · MongoDB · Prisma 7 · Mongoose 9
 tooling     Turborepo · pnpm Workspaces · Vitest · Supertest · ESLint · Pino · Git · GitHub · Vercel
 ```
 
-### `~ $ cat languages.txt`
+### `~ $ cat tech-stack.sh`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+
+<br />
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+<img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI" />
+<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+
+<br />
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
+<img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+<img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+
+<br />
+
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+<img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose" />
+
+<br />
+
+<img src="https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white" alt="Turborepo" />
+<img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+<img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+
+</div>
+
+### `~ $ cat highlights.txt`
 
 ```text
-typescript  ████████████████████  76%
-javascript  ███                   13%
-css         ██                     7%
-html        █                      3%
+agentic ui    Built a 19-component library for AI interfaces (streamed responses, command palettes, task cards) → imrishav.in
+realtime      Engineered multi-room WebSocket sync with JWT handshake auth & Postgres persistence (Scribbly)
+client-side   Built 100% in-browser Canvas & Shiki rendering pipelines with 2× Retina export (Kroma)
+testing       Wrote 66 integration tests with Vitest, Supertest & in-memory MongoDB (Second Brain)
 ```
 
-### `~ $ ls -t projects | head -6`
+### `~ $ cat now.txt`
 
 ```text
-2026-12-09  kroma.
-2026-12-03  scribbly
-2026-12-02  second-brain
-2026-06-04  cryptic.
-2026-03-24  expense-tracker
-2026-03-09  UrbanCars.
-```
-
-### `~ $ stats`
-
-```text
-repositories   10
-ui components  19 (agentic-AI UI pattern library on imrishav.in)
-followers      1
-contributions  325+ (last 12 months)
+building   Codebase-intelligence AI agent that reads repositories & reviews pull requests in public
+status     Open to Full-Stack / Frontend Engineering roles (India · Remote)
 ```
 
 ### `~ $ contact`
