@@ -111,7 +111,7 @@ tooling     Turborepo · pnpm Workspaces · Vitest · Supertest · ESLint · Pin
 ### `~ $ cat highlights.txt`
 
 ```text
-agentic ui    Built a 19-component library for AI interfaces (streamed responses, command palettes, task cards) → imrishav.in
+agentic ui    Built 19 components for AI interfaces (streamed responses, command palettes, task cards) → imrishav.in
 realtime      Engineered multi-room WebSocket sync with JWT handshake auth & Postgres persistence (Scribbly)
 client-side   Built 100% in-browser Canvas & Shiki rendering pipelines with 2× Retina export (Kroma)
 testing       Wrote 66 integration tests with Vitest, Supertest & in-memory MongoDB (Second Brain)
