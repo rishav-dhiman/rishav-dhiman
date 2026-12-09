@@ -1,12 +1,12 @@
 ### `~ $ whoami`
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
 ```text
 rishav dhiman — full-stack developer (india · open to work)
 building full-stack web apps in React & Next.js on the front, typed Express & WebSocket APIs on the back
 currently exploring agentic AI & codebase-intelligence tools in public
 ```
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ### `~ $ ls projects/`
 
