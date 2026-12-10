@@ -26,27 +26,27 @@ rishav dhiman   full-stack developer (india · open to work)
 <tr>
   <td align="left"><a href="https://github.com/rishav-dhiman/kroma"><b>kroma.</b></a></td>
   <td align="left">Browser-native screenshot &amp; code frame studio with 3D tilt, mesh gradients, live URL capture, and 2× Retina export · <code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Tailwind v4</code> <code>Shiki</code> <code>Canvas</code></td>
-  <td align="left"><a href="https://vercel.app">kroma-frame-studio.vercel.app</a></td>
+  <td align="left"><a href="https://kroma-frame-studio.vercel.app">kroma-frame-studio.vercel.app</a></td>
 </tr>
 <tr>
   <td align="left"><a href="https://github.com/rishav-dhiman/scribbly"><b>scribbly</b></a></td>
   <td align="left">Multiplayer hand-drawn whiteboard with live cursors, per-room chat, and JWT-authenticated WebSocket rooms · <code>Next.js 16</code> <code>Express 5</code> <code>ws</code> <code>PostgreSQL (Neon)</code> <code>Prisma 7</code> <code>Turborepo</code> <code>Rough.js</code></td>
-  <td align="left"><a href="https://vercel.app">scribbly-board.vercel.app</a></td>
+  <td align="left"><a href="https://scribbly-board.vercel.app">scribbly-board.vercel.app</a></td>
+</tr>
+  <tr>
+  <td align="left"><a href="https://github.com/rishav-dhiman/second-brain"><b>second-brain</b></a></td>
+  <td align="left">Full-stack knowledge management app with tags, Ctrl+K search, public share links, and 66 integration tests · <code>React 19</code> <code>Vite 8</code> <code>Express 5</code> <code>MongoDB</code> <code>Mongoose 9</code> <code>JWT</code> <code>Zod</code> <code>Vitest</code></td>
+  <td align="left"><a href="https://second-brain-project-rishav.vercel.app">second-brain-project-rishav.vercel.app</a></td>
 </tr>
 <tr>
   <td align="left"><a href="https://github.com/rishav-dhiman/cryptic"><b>cryptic.</b></a></td>
   <td align="left">Real-time crypto analytics terminal with live WebSocket trade streams, OHLCV charts, and Ctrl+K omnibar · <code>Next.js 16</code> <code>TypeScript</code> <code>Tailwind v4</code> <code>Shadcn UI</code> <code>Lightweight Charts</code> <code>CoinGecko</code></td>
-  <td align="left"><a href="https://vercel.app">cryptic-dashboard.vercel.app</a></td>
-</tr>
-<tr>
-  <td align="left"><a href="https://github.com/rishav-dhiman/second-brain"><b>second-brain</b></a></td>
-  <td align="left">Full-stack knowledge management app with tags, Ctrl+K search, public share links, and 66 integration tests · <code>React 19</code> <code>Vite 8</code> <code>Express 5</code> <code>MongoDB</code> <code>Mongoose 9</code> <code>JWT</code> <code>Zod</code> <code>Vitest</code></td>
-  <td align="left"><a href="https://vercel.app">second-brain-project-rishav.vercel.app</a></td>
+  <td align="left"><a href="https://cryptic-dashboard.vercel.app">cryptic-dashboard.vercel.app</a></td>
 </tr>
 <tr>
   <td align="left"><a href="https://github.com/rishav-dhiman/expense-tracker"><b>expense-tracker</b></a></td>
   <td align="left">MERN personal finance &amp; budget tracker with Zod inline validation, year filtering, and month-over-month analytics · <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Tailwind CSS</code> <code>JWT</code> <code>Zod</code></td>
-  <td align="left"><a href="https://vercel.app">budget-expense-tracker-project.vercel.app</a></td>
+  <td align="left"><a href="https://budget-expense-tracker-project.vercel.app">budget-expense-tracker-project.vercel.app</a></td>
 </tr>
 </tbody>
 </table>
