@@ -24,7 +24,7 @@ rishav dhiman   full-stack developer (india · open to work)
 </thead>
 <tbody>
 <tr>
-  <td align="left"><a href="https://github.com"><b>kroma.</b></a></td>
+  <td align="left"><a href="https://github.com/rishav-dhiman/kroma"><b>kroma.</b></a></td>
   <td align="left">Browser-native screenshot &amp; code frame studio with 3D tilt, mesh gradients, live URL capture, and 2× Retina export · <code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Tailwind v4</code> <code>Shiki</code> <code>Canvas</code></td>
   <td align="left"><a href="https://vercel.app">kroma-frame-studio.vercel.app</a></td>
 </tr>
