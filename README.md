@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="asset/header-clouds.png" width="100%" alt="Pixel art night clouds header" />
+  <img src="assets/header-clouds.jpg" width="100%" alt="Pixel art night clouds header" />
 </p>
 
 ### `~ $ whoami`
@@ -135,6 +135,6 @@ status     Open to Full-Stack / Frontend / Backend / AI Engineering roles (India
 <sub>Plain Terminal · every line is real data</sub>
 
 <p align="center">
-  <img src="asset/footer-garden.jpg" width="100%" alt="Pixel art meadow footer" />
+  <img src="assets/footer-garden.jpg" width="100%" alt="Pixel art meadow footer" />
 </p>
 
