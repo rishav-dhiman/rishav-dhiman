@@ -1,4 +1,6 @@
-<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<p align="center">
+  <img src="assets/header-clouds.png" width="100%" alt="Pixel art night clouds header" />
+</p>
 
 ### `~ $ whoami`
 
