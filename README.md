@@ -132,4 +132,7 @@ status     Open to Full-Stack / Frontend / Backend / AI Engineering roles (India
 
 <sub>Plain Terminal · every line is real data</sub>
 
-<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+<p align="center">
+  <img src="assets/footer-garden.jpg" width="100%" alt="Pixel art meadow footer" />
+</p>
+
